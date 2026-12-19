@@ -1,0 +1,101 @@
+{
+  "updatedAt": "2026-12-19T21:22:28.711Z",
+  "total": 10,
+  "availableCount": 10,
+  "items": [
+    {
+      "id": "revo-uninstaller-android",
+      "name": "Revo Uninstaller (Android)",
+      "category": "play",
+      "url": "https://play.google.com/store/apps/details?id=com.vsrevogroup.revouninstaller",
+      "status": 200,
+      "available": true,
+      "text": "Ready for download"
+    },
+    {
+      "id": "revo-app-manager-android",
+      "name": "Revo App Manager (Android)",
+      "category": "play",
+      "url": "https://play.google.com/store/apps/details?id=com.vsrevogroup.app.file.manager.usage.permission.restrain.explore.optimizer.analyzer.scan.phone",
+      "status": 200,
+      "available": true,
+      "text": "Ready for download"
+    },
+    {
+      "id": "revo-permission-analyzer-android",
+      "name": "Revo Permission Analyzer (Android)",
+      "category": "play",
+      "url": "https://play.google.com/store/apps/details?id=com.vsrevogroup.revoapppermissions",
+      "status": 200,
+      "available": true,
+      "text": "Ready for download"
+    },
+    {
+      "id": "revo-uninstaller-free-exe",
+      "name": "Revo Uninstaller Free v2.7.5 (.exe)",
+      "category": "file",
+      "url": "https://revouninstaller.b-cdn.net/ruf275/revosetup.exe",
+      "status": 200,
+      "available": true,
+      "size": "11.3 MB",
+      "text": "Ready (11.3 MB)"
+    },
+    {
+      "id": "revo-uninstaller-fallback-exe",
+      "name": "Revo Uninstaller Free - общ (.exe)",
+      "category": "file",
+      "url": "https://revouninstaller.b-cdn.net/revosetup.exe",
+      "status": 200,
+      "available": true,
+      "size": "11.3 MB",
+      "text": "Ready (11.3 MB)"
+    },
+    {
+      "id": "revo-uninstaller-pro-exe",
+      "name": "Revo Uninstaller Pro v5.5.6 (.exe)",
+      "category": "file",
+      "url": "https://revouninstaller.b-cdn.net/rup556/RevoUninProSetup.exe",
+      "status": 200,
+      "available": true,
+      "size": "17.5 MB",
+      "text": "Ready (17.5 MB)"
+    },
+    {
+      "id": "revo-reg-cleaner-free-exe",
+      "name": "Revo Registry Cleaner Free v2.2.9 (.exe)",
+      "category": "file",
+      "url": "https://revoregcleaner.b-cdn.net/rrc229/RevoRegCleanerFreeSetup.exe",
+      "status": 200,
+      "available": true,
+      "size": "94.1 MB",
+      "text": "Ready (94.1 MB)"
+    },
+    {
+      "id": "revo-download-page",
+      "name": "Revo Downloads (обща страница)",
+      "category": "page",
+      "url": "https://www.revouninstaller.com/revo-uninstaller-free-download/",
+      "status": 200,
+      "available": true,
+      "text": "Активна (200)"
+    },
+    {
+      "id": "revo-free-page",
+      "name": "Revo Uninstaller Free (страница)",
+      "category": "page",
+      "url": "https://www.revouninstaller.com/products/revo-uninstaller-free/",
+      "status": 200,
+      "available": true,
+      "text": "Активна (200)"
+    },
+    {
+      "id": "revo-pro-page",
+      "name": "Revo Uninstaller Pro (страница)",
+      "category": "page",
+      "url": "https://www.revouninstaller.com/products/revo-uninstaller-pro/",
+      "status": 200,
+      "available": true,
+      "text": "Активна (200)"
+    }
+  ]
+}
